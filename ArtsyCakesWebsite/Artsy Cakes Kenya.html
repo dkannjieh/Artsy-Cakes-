@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artsy Cakes Kenya — Custom Celebration Cakes | A Taste of Pride</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#632D26',
+            'on-primary': '#FFFFFF',
+            'primary-container': '#F8E9E6',
+            'on-primary-container': '#380C08',
+            'secondary': '#A85D59',
+            'on-secondary': '#FFFFFF',
+            'secondary-container': '#FFDAD7',
+            'on-secondary-container': '#3B0809',
+            'tertiary': '#B7D6C9',
+            'on-tertiary': '#1A352D',
+            'tertiary-container': '#D8F8EA',
+            'on-tertiary-container': '#032018',
+            'blush': '#F8E9E6',
+            'on-blush': '#632D26',
+            'surface': '#F8F4EE',
+            'on-surface': '#251917',
+            'on-surface-variant': '#534341',
+            'surface-container-lowest': '#FFFFFF',
+            'surface-container-low': '#F8E9E6',
+            'surface-container': '#F4F0EA',
+            'surface-container-high': '#E6E2DC',
+            'outline': '#857370',
+            'outline-variant': '#D8C2BE',
+            'error': '#BA1A1A',
+            'on-error': '#FFFFFF',
+          },
+          borderRadius: {
+            'sm': '8px',
+            'DEFAULT': '12px',
+            'md': '16px',
+            'lg': '24px',
+            'xl': '32px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '48px',
+            'section-lg': '80px',
+            'page-margin': '24px',
+          },
+          fontFamily: {
+            'display': ['"Playfair"', 'serif'],
+            'headline': ['"Playfair"', 'serif'],
+            'script': ['"Dancing Script"', 'cursive'],
+            'title': ['"Poppins"', 'sans-serif'],
+            'body': ['"Poppins"', 'sans-serif'],
+            'label': ['"Poppins"', 'sans-serif'],
+          },
+          fontSize: {
+            'display-lg': ['60px', { lineHeight: '66px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+            'script-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '600' }],
+            'script-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+            'script-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '250ms',
+            'surface-exit': '150ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Google Fonts & Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&family=Dancing+Script:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+
+  <!-- Consolidated Custom Styles -->
+  <style>
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    /* Smooth subtle entrance for modal & gallery items */
+    @keyframes fadeScaleIn {
+      from {
+        opacity: 0;
+        transform: scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .animate-modal-in {
+      animation: fadeScaleIn 200ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+
+    /* Prevent horizontal overflow on small viewports */
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-tertiary selection:text-on-tertiary">
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- A. Navigation / Header -->
+    <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-full pr-gutter-sm">
+          <svg class="w-12 h-12 shrink-0 transition-transform duration-state-change group-hover:scale-105" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <circle cx="50" cy="50" r="47" fill="#B7D6C9" stroke="#A85D59" stroke-width="2.5"></circle>
+            <path d="M18 52C28 38 68 35 83 48C86 51 82 65 70 67C52 70 25 68 18 52Z" fill="#A85D59" opacity="0.72"></path>
+            <path d="M36 47V39C36 37.5 37.5 36 39 36H61C62.5 36 64 37.5 64 39V47" stroke="#632D26" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M32 54V47H68V54" stroke="#632D26" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M32 49C36 52 40 49 44 51C48 53 52 49 56 51C60 53 64 49 68 51" stroke="#632D26" stroke-width="1.8" stroke-linecap="round"></path>
+            <circle cx="50" cy="32" r="3" fill="#632D26"></circle>
+            <path d="M50 29C51 24 55 21 58 21" stroke="#632D26" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-primary leading-tight">Artsy Cakes Kenya</span>
+            <span class="font-script text-script-md text-secondary leading-none">A Taste of Pride</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change">Home</a>
+          <a href="#our-cakes" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Our Cakes</a>
+          <a href="#occasions" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Occasions</a>
+          <a href="#gallery" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Gallery</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">About Us</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#custom-builder" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change">
+            <span class="text-label-lg">Order Your Cake</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-blush text-primary border border-outline-variant hover:bg-tertiary transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Collapsible Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-container-lowest border-t border-outline-variant px-gutter-lg py-gutter-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="#home" class="mobile-nav-link font-label text-title-md text-primary py-gutter-xs">Home</a>
+          <a href="#our-cakes" class="mobile-nav-link font-label text-title-md text-on-surface-variant py-gutter-xs">Our Cakes</a>
+          <a href="#occasions" class="mobile-nav-link font-label text-title-md text-on-surface-variant py-gutter-xs">Occasions</a>
+          <a href="#gallery" class="mobile-nav-link font-label text-title-md text-on-surface-variant py-gutter-xs">Gallery</a>
+          <a href="#about" class="mobile-nav-link font-label text-title-md text-on-surface-variant py-gutter-xs">About Us</a>
+          <a href="#contact" class="mobile-nav-link font-label text-title-md text-on-surface-variant py-gutter-xs">Contact</a>
+          <a href="#custom-builder" class="mobile-nav-link inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg mt-gutter-xs">Order Your Cake</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- B. Editorial Hero Section -->
+      <section id="home" class="relative overflow-hidden bg-surface py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left Editorial Copy (7 cols) -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+              <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-blush border border-outline-variant">
+                <span class="material-symbols-outlined text-secondary text-body-lg" aria-hidden="true">cake</span>
+                <span class="font-label text-label-sm text-primary">Custom Cakes Made With Love, Just For You!</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-script text-script-lg-mobile lg:text-script-lg text-secondary">Cakes that Celebrate Life&#39;s Sweetest Moments</span>
+                <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-primary text-balance">
+                  Cakes That Make Every Moment Sweeter.
+                </h1>
+              </div>
+
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                From intimate celebrations to unforgettable milestones, we create beautiful custom cakes designed with love, creativity and a touch of artistry.
+              </p>
+
+              <!-- Primary & Secondary CTAs + Direct WhatsApp -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="#custom-builder" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="text-label-lg">Design Your Cake</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#occasions" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full border border-primary text-primary bg-surface-container-lowest font-label hover:bg-blush transition-colors duration-state-change">
+                  <span class="text-label-lg">Explore Our Creations</span>
+                </a>
+
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20ordering%20a%20custom%20cake." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-tertiary text-on-tertiary font-label hover:bg-blush transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">WhatsApp Us</span>
+                </a>
+              </div>
+
+              <!-- Tasteful Brand Signature Strip -->
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-md border-t border-outline-variant w-full">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-tertiary text-on-tertiary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">palette</span>
+                  </span>
+                  <span class="font-body text-body-md text-on-surface-variant">Bespoke Designs</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-blush text-primary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+                  </span>
+                  <span class="font-body text-body-md text-on-surface-variant">Premium Ingredients</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-tertiary text-on-tertiary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+                  </span>
+                  <span class="font-body text-body-md text-on-surface-variant">On-Time Delivery</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Asymmetrical Arched Hero Visual (5 cols) -->
+            <div class="lg:col-span-5 relative">
+              <div class="relative bg-blush rounded-t-full rounded-b-xl p-gutter-md lg:p-gutter-lg border border-outline-variant">
+                <div class="overflow-hidden rounded-t-full rounded-b-lg aspect-[3/4] bg-surface-container-lowest">
+                  <img
+                    src="images/real_cake_12.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x800/F8E9E6/632D26?text=Artsy+Cakes+Kenya';"
+                    alt="Two-tier blush pink and white celebration cake with butterflies and gold spheres by Artsy Cakes Kenya"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <!-- Floating Baked With Love Seal -->
+                <div class="absolute -bottom-4 -left-4 lg:-left-6 w-28 h-28 rounded-full bg-tertiary border-2 border-dashed border-primary flex flex-col items-center justify-center text-center p-gutter-sm shadow-sm">
+                  <span class="font-label text-label-sm text-on-tertiary uppercase tracking-wider">Baked With</span>
+                  <span class="font-script text-script-md text-primary leading-none">Love</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. Cake Categories / Explore Our Creations -->
+      <section id="occasions" class="py-section-sm lg:py-section-lg bg-blush">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-script text-script-md text-secondary">Made for Every Special Occasion</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance">Explore Our Creations</h2>
+            </div>
+            <p class="font-body text-body-md text-on-blush max-w-md text-pretty">
+              Custom cakes range from KSH 3,500 to KSH 10,000 depending on the occasion, size, and design. Select an occasion to start your request.
+            </p>
+          </div>
+
+          <!-- Editorial Asymmetric Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-lg items-stretch">
+            <!-- 1. Birthday Cakes (4 cols) -->
+            <article class="lg:col-span-4 bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-surface-container">
+                  <img
+                    src="images/real_cake_02.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Birthday+Cakes';"
+                    alt="Pastel pink two-tier butterfly 1st birthday cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-primary">Birthday Cakes</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Vibrant, joyful, and tailored to every age—from milestone numbers to floral buttercream.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg">
+                <button type="button" onclick="selectOccasionAndScroll('Birthday')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change">
+                  <span>Order This Cake</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 2. Wedding Cakes (4 cols) -->
+            <article class="lg:col-span-4 bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-surface-container">
+                  <img
+                    src="images/real_cake_16.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Wedding+Cakes';"
+                    alt="Four-tier terracotta and traditional print wedding celebration cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-primary">Wedding Cakes</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Timeless multi-tier centerpieces crafted with delicate sugar florals and your wedding palette.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg">
+                <button type="button" onclick="selectOccasionAndScroll('Wedding')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change">
+                  <span>Order This Cake</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 3. Anniversary Cakes (4 cols) -->
+            <article class="lg:col-span-4 bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-surface-container">
+                  <img
+                    src="images/real_cake_18.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Anniversary+Cakes';"
+                    alt="Two-tier terracotta and ivory anniversary cake with florals and dried palm spears"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-primary">Anniversary Cakes</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Romantic silhouettes with blush roses, gold leaf accents, and heartfelt inscriptions.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg">
+                <button type="button" onclick="selectOccasionAndScroll('Anniversary')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change">
+                  <span>Order This Cake</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 4. Baby Shower Cakes (3 cols) -->
+            <article class="lg:col-span-3 bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-surface-container">
+                  <img
+                    src="images/real_cake_07.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Baby+Shower+Cakes';"
+                    alt="Pastel themed milestone baby celebration cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-primary">Baby Shower Cakes</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Gentle pastel buttercream and sweet themed touches to welcome little ones.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <button type="button" onclick="selectOccasionAndScroll('Baby shower')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change">
+                  <span>Explore Designs</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 5. Corporate Event Cakes (3 cols) -->
+            <article class="lg:col-span-3 bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-surface-container">
+                  <img
+                    src="images/real_cake_09.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Corporate+Cakes';"
+                    alt="Classic cream and gold celebration sheet cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-primary">Corporate Event Cakes</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Polished, brand-matched cakes for launches, anniversaries, and team milestones.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <button type="button" onclick="selectOccasionAndScroll('Corporate event')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change">
+                  <span>Explore Designs</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 6. Graduation Cakes (3 cols) -->
+            <article class="lg:col-span-3 bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-surface-container">
+                  <img
+                    src="images/real_cake_05.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Graduation+Cakes';"
+                    alt="Two-tier cream and black graduation cake with gold spheres"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-primary">Graduation Cakes</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Proud celebratory tiers with custom toppers and rich buttercream finishes.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <button type="button" onclick="selectOccasionAndScroll('Graduation')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change">
+                  <span>Explore Designs</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 7. Custom Celebration Cakes (3 cols) -->
+            <article class="lg:col-span-3 bg-tertiary rounded-lg overflow-hidden border border-outline-variant flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-surface-container">
+                  <img
+                    src="images/real_cake_06.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/B7D6C9/1A352D?text=Custom+Cakes';"
+                    alt="Kenyan heritage two-tier custom celebration cake with traditional shield and spears"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-on-tertiary">Custom Celebration Cakes</h3>
+                  <p class="font-body text-body-md text-on-tertiary">Have a dream theme or cultural tribute? We bring bespoke ideas to life.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <button type="button" onclick="selectOccasionAndScroll('Other')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change">
+                  <span>Order This Cake</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. Featured Cakes / Best-Selling Creations -->
+      <section id="our-cakes" class="py-section-sm lg:py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-script text-script-md text-secondary">Signature Studio Styles</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance">Featured Cake Creations</h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+              Prices range from KSH 3,500 to KSH 10,000 depending on the occasion, size, and custom details. Tap to enquire on WhatsApp.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Featured 1 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_12.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Blush+Butterfly';"
+                    alt="Blush Butterfly Two-Tier Birthday Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Elegant Birthday</span>
+                  <h3 class="font-title text-title-md text-primary">Blush Butterfly Two-Tier</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Soft pink ombre buttercream finished with golden butterflies and pearl spheres.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">From KSH 4,500</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20the%20Blush%20Butterfly%20Two-Tier%20Cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Featured 2 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_18.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Terracotta+Floral';"
+                    alt="Terracotta and Ivory Floral Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Anniversary &amp; Floral</span>
+                  <h3 class="font-title text-title-md text-primary">Terracotta &amp; Ivory Floral</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Warm terracotta and ivory tiers styled with fresh blooms and dried palm accents.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">From KSH 5,500</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20the%20Terracotta%20%26%20Ivory%20Floral%20cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Featured 3 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_16.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Grand+Heritage';"
+                    alt="Grand Heritage Four-Tier Wedding Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Luxury Wedding</span>
+                  <h3 class="font-title text-title-md text-primary">Grand Heritage Multi-Tier</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Show-stopping multi-tier wedding and ruracio centerpiece with custom pattern work.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">KSH 8,500 – 10,000</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20the%20Grand%20Heritage%20Multi-Tier%20wedding%20cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Featured 4 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_06.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Kenyan+Heritage';"
+                    alt="Kenyan Pride Heritage Custom Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Custom Heritage</span>
+                  <h3 class="font-title text-title-md text-primary">Kenyan Pride Heritage Tier</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Bespoke cultural celebration cake adorned with handcrafted shields and Maasai details.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">From KSH 6,500</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20the%20Kenyan%20Pride%20Heritage%20Tier%20cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Featured 5 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_05.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Graduation+Cake';"
+                    alt="Pearl and Gold Graduation Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Graduation</span>
+                  <h3 class="font-title text-title-md text-primary">Pearl &amp; Gold Graduation</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Two-tier ivory and black celebration cake topped with a grad cap and gold spheres.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">From KSH 4,500</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20the%20Pearl%20%26%20Gold%20Graduation%20cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Featured 6 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_04.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Character+Dream';"
+                    alt="Pastel Character Theme Birthday Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Character &amp; Theme</span>
+                  <h3 class="font-title text-title-md text-primary">Pastel Character Dream</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Playful two-tier pastel theme cake with custom character toppers and piped borders.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">From KSH 4,000</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20a%20Pastel%20Character%20Dream%20theme%20cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Featured 7 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_01.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Three+Tier+Gala';"
+                    alt="Grand Three-Tier Celebration Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Multi-Tier Celebration</span>
+                  <h3 class="font-title text-title-md text-primary">Grand Three-Tier Gala</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Statement three-tier black and gold centerpiece for milestone graduations and galas.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">KSH 7,500 – 10,000</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20the%20Grand%20Three-Tier%20Gala%20cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Featured 8 -->
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-blush">
+                  <img
+                    src="images/real_cake_13.jpg"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Keepsake+Book';"
+                    alt="Custom Sculpted Book and Personalized Message Cake"
+                    class="w-full h-full object-cover"
+                  >
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Personalized Message</span>
+                  <h3 class="font-title text-title-md text-primary">Bespoke Keepsake Book</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Hand-sculpted book cake with edible photo print and heartfelt dedication.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex flex-col gap-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm text-primary tabular-nums">From KSH 3,500</span>
+                <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20a%20Bespoke%20Keepsake%20Book%20cake." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span class="text-label-lg">Enquire on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Interactive 4-Step Custom Cake Builder -->
+      <section id="custom-builder" class="py-section-sm lg:py-section-lg bg-blush">
+        <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="text-center flex flex-col items-center gap-gutter-xs">
+            <span class="font-script text-script-lg-mobile lg:text-script-lg text-secondary">Design Your Dream Cake</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance">Custom Cake Request Builder</h2>
+            <p class="font-body text-body-lg text-on-blush max-w-2xl text-pretty">
+              Tell us about your celebration in four simple steps. No account needed—your details generate a ready-to-send WhatsApp request.
+            </p>
+          </div>
+
+          <!-- Multi-Step Card -->
+          <div class="bg-surface-container-lowest rounded-xl p-gutter-lg lg:p-gutter-xl border border-outline-variant shadow-sm flex flex-col gap-gutter-xl">
+            <!-- Progress Indicator -->
+            <div aria-label="Order progress" class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+              <button type="button" onclick="goToStep(1)" id="step-tab-1" class="step-tab flex items-center gap-gutter-sm p-gutter-sm rounded-DEFAULT bg-primary text-on-primary text-left transition-colors duration-state-change">
+                <span class="w-7 h-7 rounded-full bg-surface-container-lowest text-primary font-label text-label-sm flex items-center justify-center shrink-0 tabular-nums">1</span>
+                <span class="font-label text-label-sm">Occasion &amp; Style</span>
+              </button>
+              <button type="button" onclick="goToStep(2)" id="step-tab-2" class="step-tab flex items-center gap-gutter-sm p-gutter-sm rounded-DEFAULT bg-surface-container text-on-surface-variant text-left transition-colors duration-state-change">
+                <span class="w-7 h-7 rounded-full bg-surface-container-lowest text-primary font-label text-label-sm flex items-center justify-center shrink-0 tabular-nums">2</span>
+                <span class="font-label text-label-sm">Flavours &amp; Size</span>
+              </button>
+              <button type="button" onclick="goToStep(3)" id="step-tab-3" class="step-tab flex items-center gap-gutter-sm p-gutter-sm rounded-DEFAULT bg-surface-container text-on-surface-variant text-left transition-colors duration-state-change">
+                <span class="w-7 h-7 rounded-full bg-surface-container-lowest text-primary font-label text-label-sm flex items-center justify-center shrink-0 tabular-nums">3</span>
+                <span class="font-label text-label-sm">Event &amp; Delivery</span>
+              </button>
+              <button type="button" onclick="goToStep(4)" id="step-tab-4" class="step-tab flex items-center gap-gutter-sm p-gutter-sm rounded-DEFAULT bg-surface-container text-on-surface-variant text-left transition-colors duration-state-change">
+                <span class="w-7 h-7 rounded-full bg-surface-container-lowest text-primary font-label text-label-sm flex items-center justify-center shrink-0 tabular-nums">4</span>
+                <span class="font-label text-label-sm">Review &amp; Send</span>
+              </button>
+            </div>
+
+            <form id="custom-cake-form" class="flex flex-col gap-gutter-lg" novalidate>
+              <!-- Step 1: Occasion & Cake Details -->
+              <div id="builder-step-1" class="builder-panel flex flex-col gap-gutter-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Type of Cake / Occasion *</span>
+                    <select id="field-occasion" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                      <option value="Birthday">Birthday</option>
+                      <option value="Wedding">Wedding</option>
+                      <option value="Anniversary">Anniversary</option>
+                      <option value="Baby shower">Baby shower</option>
+                      <option value="Graduation">Graduation</option>
+                      <option value="Corporate event">Corporate event</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Cake Design Style *</span>
+                    <select id="field-design" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                      <option value="Simple and elegant">Simple and elegant</option>
+                      <option value="Floral design">Floral design</option>
+                      <option value="Chocolate drip">Chocolate drip</option>
+                      <option value="Character/theme cake">Character / theme cake</option>
+                      <option value="Luxury multi-tier">Luxury multi-tier</option>
+                      <option value="Custom design">Custom design</option>
+                    </select>
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-primary">Personalised Cake Message</span>
+                  <input id="field-message" type="text" placeholder="e.g. Happy 30th Birthday Amina!" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                </label>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-primary">Cake Inspiration Photograph (Optional)</span>
+                  <label for="field-photo" class="flex flex-col items-center justify-center gap-gutter-sm p-gutter-lg rounded-md border-2 border-dashed border-outline-variant bg-surface hover:bg-blush cursor-pointer transition-colors duration-state-change text-center">
+                    <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">add_photo_alternate</span>
+                    <span id="photo-label-text" class="font-body text-body-md text-on-surface-variant">Tap to attach a reference photo (you can also share it directly in WhatsApp chat)</span>
+                    <input id="field-photo" type="file" accept="image/*" class="sr-only">
+                  </label>
+                </div>
+
+                <div class="flex justify-end">
+                  <button type="button" onclick="nextStep(2)" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+                    <span>Next: Flavours &amp; Size</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 2: Flavours, Size & Design -->
+              <div id="builder-step-2" hidden class="builder-panel flex flex-col gap-gutter-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Cake Size / Servings *</span>
+                    <select id="field-size" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                      <option value="Small (1kg / ~10-12 servings)">Small (approx. 1kg)</option>
+                      <option value="Medium (2kg / ~20-25 servings)">Medium (approx. 2kg)</option>
+                      <option value="Large (3kg+ / ~35+ servings)">Large (approx. 3kg+)</option>
+                      <option value="Custom size / Multi-tier">Custom size / Multi-tier</option>
+                    </select>
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Preferred Cake Flavour *</span>
+                    <select id="field-flavour" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                      <option value="Vanilla">Vanilla</option>
+                      <option value="Chocolate">Chocolate</option>
+                      <option value="Red velvet">Red velvet</option>
+                      <option value="Lemon">Lemon</option>
+                      <option value="Marble">Marble</option>
+                      <option value="Other / Let us discuss">Other / Let us discuss</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Filling Preferences</span>
+                    <input id="field-filling" type="text" placeholder="e.g. Cream cheese, strawberry compote, chocolate ganache" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Preferred Icing / Colours</span>
+                    <input id="field-colours" type="text" placeholder="e.g. Soft blush pink, mint sage, and gold accents" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-primary">Decorations &amp; Additional Details</span>
+                  <textarea id="field-decorations" rows="2" placeholder="e.g. Fresh roses, gold acrylic topper, pearl border..." class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary"></textarea>
+                </label>
+
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <button type="button" onclick="goToStep(1)" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full border border-outline text-primary font-label text-label-lg hover:bg-blush transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                    <span>Back</span>
+                  </button>
+                  <button type="button" onclick="nextStep(3)" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+                    <span>Next: Event &amp; Delivery</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 3: Event & Delivery Details -->
+              <div id="builder-step-3" hidden class="builder-panel flex flex-col gap-gutter-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Event Date *</span>
+                    <input id="field-date" type="date" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Delivery or Collection *</span>
+                    <select id="field-delivery-type" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                      <option value="Delivery">Delivery</option>
+                      <option value="Collection">Collection</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Delivery Location (if delivery)</span>
+                    <input id="field-location" type="text" placeholder="e.g. Kilimani, Nairobi" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Estimated Budget (KSH 3,500 – 10,000)</span>
+                    <input id="field-budget" type="text" placeholder="e.g. KSH 4,500 (ranges KSH 3,500 – 10,000)" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-primary">Additional Instructions</span>
+                  <textarea id="field-instructions" rows="2" placeholder="Any allergies, preferred delivery window, or special notes..." class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary"></textarea>
+                </label>
+
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <button type="button" onclick="goToStep(2)" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full border border-outline text-primary font-label text-label-lg hover:bg-blush transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                    <span>Back</span>
+                  </button>
+                  <button type="button" onclick="nextStep(4)" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+                    <span>Next: Review &amp; Send</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 4: Customer Contact & Review -->
+              <div id="builder-step-4" hidden class="builder-panel flex flex-col gap-gutter-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Your Full Name *</span>
+                    <input id="field-name" type="text" required placeholder="e.g. Grace Muthoni" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-primary">Phone / WhatsApp Number *</span>
+                    <input id="field-phone" type="tel" required inputmode="tel" placeholder="e.g. 0712 345 678" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+                  </label>
+                </div>
+
+                <!-- Review Summary Box -->
+                <div class="rounded-lg bg-surface p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-md text-primary">Your Cake Request Summary</h3>
+                    <div class="flex items-center gap-gutter-sm">
+                      <button type="button" onclick="copyRequestSummary()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-outline text-primary font-label text-label-sm hover:bg-blush transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+                        <span id="copy-btn-label">Copy Details</span>
+                      </button>
+                      <span class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-tertiary text-on-tertiary">Ready for WhatsApp</span>
+                    </div>
+                  </div>
+                  <pre id="whatsapp-preview" class="font-body text-body-md text-on-surface-variant whitespace-pre-wrap leading-relaxed"></pre>
+                </div>
+
+                <p id="builder-error" hidden role="alert" class="font-body text-body-md text-error bg-secondary-container px-gutter-md py-gutter-sm rounded-DEFAULT">
+                  Please enter your full name and phone number before sending your request.
+                </p>
+
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                  <button type="button" onclick="goToStep(3)" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full border border-outline text-primary font-label text-label-lg hover:bg-blush transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                    <span>Back</span>
+                  </button>
+                  <button type="button" onclick="submitCakeToWhatsApp()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                    <span>Send My Cake Request on WhatsApp</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. How It Works -->
+      <section class="py-section-sm lg:py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="text-center flex flex-col items-center gap-gutter-xs">
+            <span class="font-script text-script-md text-secondary">Simple &amp; Personal</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">How Ordering Works</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-blush text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+              </div>
+              <h3 class="font-title text-title-md text-primary">1. Choose Your Inspiration</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Browse our cake creations or share your own design reference.</p>
+            </div>
+
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit_note</span>
+              </div>
+              <h3 class="font-title text-title-md text-primary">2. Tell Us What You Want</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Select your preferred flavour, size, colours and occasion.</p>
+            </div>
+
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-blush text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">forum</span>
+              </div>
+              <h3 class="font-title text-title-md text-primary">3. Confirm Your Order</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Chat with us on WhatsApp to discuss your requirements and availability.</p>
+            </div>
+
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md h-full">
+              <div class="w-12 h-12 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">celebration</span>
+              </div>
+              <h3 class="font-title text-title-md text-primary">4. Celebrate</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Receive your beautifully crafted cake and enjoy the moment.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. Why Choose Artsy Cakes Kenya? -->
+      <section class="py-section-sm lg:py-section-lg bg-secondary text-on-secondary">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span class="font-script text-script-lg-mobile lg:text-script-lg text-tertiary">Why Choose Us?</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-secondary text-balance">Every Cake Tells a Beautiful Story.</h2>
+              <p class="font-body text-body-lg text-on-secondary text-pretty">
+                We believe every celebration deserves something special. Every cake is thoughtfully designed and crafted to make your sweetest moments unforgettable.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="bg-primary rounded-lg p-gutter-lg flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-tertiary text-title-lg shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">favorite</span>
+                <div>
+                  <h3 class="font-title text-title-md text-on-primary">Custom Designs Just for You</h3>
+                  <p class="font-body text-body-md text-blush">Tailored colours, themes, and personal touches for your occasion.</p>
+                </div>
+              </div>
+
+              <div class="bg-primary rounded-lg p-gutter-lg flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-tertiary text-title-lg shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">favorite</span>
+                <div>
+                  <h3 class="font-title text-title-md text-on-primary">Premium Quality Ingredients</h3>
+                  <p class="font-body text-body-md text-blush">Baked fresh with wholesome, rich ingredients you can taste in every slice.</p>
+                </div>
+              </div>
+
+              <div class="bg-primary rounded-lg p-gutter-lg flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-tertiary text-title-lg shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">favorite</span>
+                <div>
+                  <h3 class="font-title text-title-md text-on-primary">Attention to Detail</h3>
+                  <p class="font-body text-body-md text-blush">Hand-piped textures, sugar florals, and crisp finishing touches.</p>
+                </div>
+              </div>
+
+              <div class="bg-primary rounded-lg p-gutter-lg flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-tertiary text-title-lg shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">favorite</span>
+                <div>
+                  <h3 class="font-title text-title-md text-on-primary">On-Time Delivery</h3>
+                  <p class="font-body text-body-md text-blush">Reliable coordination so your cake arrives fresh for your celebration.</p>
+                </div>
+              </div>
+
+              <div class="sm:col-span-2 bg-tertiary text-on-tertiary rounded-lg p-gutter-lg flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-primary text-title-lg shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">favorite</span>
+                <div>
+                  <h3 class="font-title text-title-md text-on-tertiary">Made with Passion and Pride</h3>
+                  <p class="font-body text-body-md text-on-tertiary">True to our signature promise—A Taste of Pride in every bite.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Gallery / Cake Inspiration -->
+      <section id="gallery" class="py-section-sm lg:py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-script text-script-md text-secondary">Curated Cake Artistry</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Cake Inspiration Gallery</h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md">
+              Tap any creation to view it closer and enquire directly on WhatsApp.
+            </p>
+          </div>
+
+          <!-- Category Filter Chips -->
+          <div role="tablist" aria-label="Filter gallery by occasion" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="filterGallery('All Cakes', this)" class="gallery-filter-btn px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change">All Cakes</button>
+            <button type="button" onclick="filterGallery('Birthdays', this)" class="gallery-filter-btn px-gutter-md py-gutter-sm rounded-full bg-blush text-on-blush font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">Birthdays</button>
+            <button type="button" onclick="filterGallery('Weddings', this)" class="gallery-filter-btn px-gutter-md py-gutter-sm rounded-full bg-blush text-on-blush font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">Weddings</button>
+            <button type="button" onclick="filterGallery('Anniversaries', this)" class="gallery-filter-btn px-gutter-md py-gutter-sm rounded-full bg-blush text-on-blush font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">Anniversaries</button>
+            <button type="button" onclick="filterGallery('Baby Showers', this)" class="gallery-filter-btn px-gutter-md py-gutter-sm rounded-full bg-blush text-on-blush font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">Baby Showers</button>
+            <button type="button" onclick="filterGallery('Corporate', this)" class="gallery-filter-btn px-gutter-md py-gutter-sm rounded-full bg-blush text-on-blush font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">Corporate</button>
+            <button type="button" onclick="filterGallery('Custom Designs', this)" class="gallery-filter-btn px-gutter-md py-gutter-sm rounded-full bg-blush text-on-blush font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">Custom Designs</button>
+          </div>
+
+          <!-- Masonry-style Editorial Grid -->
+          <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <button type="button" data-category="Weddings" onclick="openLightbox('images/real_cake_16.jpg', 'Grand Heritage Wedding Trio', 'Weddings')" class="gallery-item group relative overflow-hidden rounded-lg bg-blush border border-outline-variant text-left">
+              <img
+                src="images/real_cake_16.jpg"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Grand+Heritage+Wedding';"
+                alt="Grand Heritage Wedding Trio"
+                class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-surface-enter"
+              >
+              <div class="p-gutter-md bg-surface-container-lowest flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-title text-title-md text-primary">Grand Heritage Wedding Trio</p>
+                  <span class="font-label text-label-sm text-secondary">Weddings</span>
+                </div>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">zoom_in</span>
+              </div>
+            </button>
+
+            <button type="button" data-category="Birthdays" onclick="openLightbox('images/real_cake_12.jpg', 'Blush Butterfly Two-Tier', 'Birthdays')" class="gallery-item group relative overflow-hidden rounded-lg bg-blush border border-outline-variant text-left">
+              <img
+                src="images/real_cake_12.jpg"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Blush+Butterfly';"
+                alt="Blush Butterfly Two-Tier"
+                class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-surface-enter"
+              >
+              <div class="p-gutter-md bg-surface-container-lowest flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-title text-title-md text-primary">Blush Butterfly Two-Tier</p>
+                  <span class="font-label text-label-sm text-secondary">Birthdays</span>
+                </div>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">zoom_in</span>
+              </div>
+            </button>
+
+            <button type="button" data-category="Anniversaries" onclick="openLightbox('images/real_cake_18.jpg', 'Terracotta & Ivory Floral', 'Anniversaries')" class="gallery-item group relative overflow-hidden rounded-lg bg-blush border border-outline-variant text-left">
+              <img
+                src="images/real_cake_18.jpg"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Terracotta+Floral';"
+                alt="Terracotta & Ivory Floral"
+                class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-surface-enter"
+              >
+              <div class="p-gutter-md bg-surface-container-lowest flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-title text-title-md text-primary">Terracotta &amp; Ivory Floral</p>
+                  <span class="font-label text-label-sm text-secondary">Anniversaries</span>
+                </div>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">zoom_in</span>
+              </div>
+            </button>
+
+            <button type="button" data-category="Baby Showers" onclick="openLightbox('images/real_cake_14.jpg', 'Pink Butterfly & Pearl Tier', 'Baby Showers')" class="gallery-item group relative overflow-hidden rounded-lg bg-blush border border-outline-variant text-left">
+              <img
+                src="images/real_cake_14.jpg"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Pink+Butterfly+Pearl';"
+                alt="Pink Butterfly & Pearl Tier"
+                class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-surface-enter"
+              >
+              <div class="p-gutter-md bg-surface-container-lowest flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-title text-title-md text-primary">Pink Butterfly &amp; Pearl</p>
+                  <span class="font-label text-label-sm text-secondary">Baby Showers</span>
+                </div>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">zoom_in</span>
+              </div>
+            </button>
+
+            <button type="button" data-category="Corporate" onclick="openLightbox('images/real_cake_05.jpg', 'Pearl & Gold Celebration Tier', 'Corporate')" class="gallery-item group relative overflow-hidden rounded-lg bg-blush border border-outline-variant text-left">
+              <img
+                src="images/real_cake_05.jpg"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Pearl+and+Gold';"
+                alt="Pearl & Gold Celebration Tier"
+                class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-surface-enter"
+              >
+              <div class="p-gutter-md bg-surface-container-lowest flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-title text-title-md text-primary">Pearl &amp; Gold Tier</p>
+                  <span class="font-label text-label-sm text-secondary">Corporate</span>
+                </div>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">zoom_in</span>
+              </div>
+            </button>
+
+            <button type="button" data-category="Custom Designs" onclick="openLightbox('images/real_cake_06.jpg', 'Kenyan Pride Heritage Tier', 'Custom Designs')" class="gallery-item group relative overflow-hidden rounded-lg bg-blush border border-outline-variant text-left">
+              <img
+                src="images/real_cake_06.jpg"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/F8E9E6/632D26?text=Kenyan+Pride+Heritage';"
+                alt="Kenyan Pride Heritage Tier"
+                class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-surface-enter"
+              >
+              <div class="p-gutter-md bg-surface-container-lowest flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-title text-title-md text-primary">Kenyan Pride Heritage Tier</p>
+                  <span class="font-label text-label-sm text-secondary">Custom Designs</span>
+                </div>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">zoom_in</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- I. Testimonials / Customer Love -->
+      <section class="py-section-sm lg:py-section-lg bg-tertiary">
+        <div class="max-w-4xl mx-auto px-gutter-lg flex flex-col items-center text-center gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-script text-script-md text-primary">Customer Love</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-tertiary">Sweet Words from Celebrations</h2>
+            <p class="font-label text-label-sm text-on-tertiary">Sample testimonial placeholders — ready for verified client reviews</p>
+          </div>
+
+          <div class="w-full bg-surface-container-lowest rounded-xl p-gutter-xl border border-outline-variant flex flex-col items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">format_quote</span>
+            <p id="testimonial-quote" class="font-body text-body-lg text-on-surface max-w-prose text-pretty">
+              &#34;Sample review placeholder: The custom floral cake looked stunning on our dessert table and every single guest asked who baked it.&#34;
+            </p>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <span id="testimonial-author" class="font-title text-title-md text-primary">Sample Client — Birthday</span>
+              <span id="testimonial-occasion" class="font-label text-label-sm text-secondary">Editable Testimonial Slot 1 of 3</span>
+            </div>
+            <div class="flex items-center gap-gutter-md pt-gutter-sm">
+              <button type="button" onclick="prevTestimonial()" aria-label="Previous testimonial" class="w-10 h-10 rounded-full border border-outline-variant bg-surface text-primary hover:bg-blush flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" onclick="nextTestimonial()" aria-label="Next testimonial" class="w-10 h-10 rounded-full border border-outline-variant bg-surface text-primary hover:bg-blush flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- J. About Artsy Cakes Kenya -->
+      <section id="about" class="py-section-sm lg:py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6">
+              <div class="rounded-xl overflow-hidden bg-blush p-gutter-md border border-outline-variant">
+                <img
+                  src="images/real_cake_15.jpg"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x600/F8E9E6/632D26?text=Our+Story';"
+                  alt="Mint and traditional patterned two-tier celebration cake by Artsy Cakes Kenya"
+                  class="w-full h-96 object-cover rounded-lg"
+                >
+              </div>
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-script text-script-lg-mobile lg:text-script-lg text-secondary">Our Story</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance">More Than Just Cakes. We Create Memories.</h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+                At Artsy Cakes Kenya, we believe that every special moment deserves a cake as unique as the occasion. From thoughtful birthday surprises to beautiful wedding celebrations, we bring creativity, quality and passion into every creation.
+              </p>
+              <p class="font-script text-script-md text-primary">Custom Cakes Made With Love, Just For You!</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- K. Contact and Ordering Section -->
+      <section id="contact" class="py-section-sm lg:py-section-lg bg-blush">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Direct Contact & Socials -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-script text-script-md text-secondary">Let&#39;s Chat</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Contact &amp; Direct Ordering</h2>
+                <p class="font-body text-body-lg text-on-blush">
+                  Have a question about availability, flavours, or a custom cake idea? Reach us directly on WhatsApp.
+                </p>
+              </div>
+
+              <div class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-11 h-11 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  </span>
+                  <div>
+                    <p class="font-label text-label-sm text-secondary">Phone / WhatsApp</p>
+                    <p class="font-title text-title-md text-primary tabular-nums">0711 934 244 (+254 711 934 244)</p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+                  <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20a%20cake." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                    <span>Chat With Us on WhatsApp</span>
+                  </a>
+                  <a href="https://web.facebook.com/artsycakeskenya" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-outline text-primary font-label text-label-lg hover:bg-surface transition-colors duration-state-change">
+                    <span>Facebook: Artsy Cakes Kenya</span>
+                  </a>
+                  <a href="https://www.instagram.com/artsycakeskenya" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full border border-outline text-primary font-label text-label-lg hover:bg-surface transition-colors duration-state-change">
+                    <span>Instagram: @artsycakeskenya</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Question Form -->
+            <div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-gutter-lg lg:p-gutter-xl border border-outline-variant flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-primary">Ask a Quick Question</h3>
+              <form id="quick-enquiry-form" class="flex flex-col gap-gutter-md" onsubmit="sendQuickEnquiry(event)">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-primary">Your Name</span>
+                  <input id="quick-name" type="text" required placeholder="e.g. Faith Njeri" class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-primary">Your Question</span>
+                  <textarea id="quick-question" rows="3" required placeholder="Ask about availability, delivery, or custom design ideas..." class="rounded-DEFAULT border border-outline bg-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary"></textarea>
+                </label>
+                <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-secondary text-on-secondary font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                  <span>Send Question on WhatsApp</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- L. Footer -->
+    <footer class="bg-primary text-on-primary pt-section-sm pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-headline text-headline-md text-on-primary">Artsy Cakes Kenya</span>
+            <span class="font-script text-script-md text-tertiary">A Taste of Pride.</span>
+            <p class="font-body text-body-md text-blush">
+              Bespoke celebration cakes crafted with creativity, quality ingredients, and love.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-tertiary">Navigation</h3>
+            <a href="#home" class="font-body text-body-md text-blush hover:text-on-primary">Home</a>
+            <a href="#our-cakes" class="font-body text-body-md text-blush hover:text-on-primary">Our Cakes</a>
+            <a href="#occasions" class="font-body text-body-md text-blush hover:text-on-primary">Occasions</a>
+            <a href="#gallery" class="font-body text-body-md text-blush hover:text-on-primary">Gallery</a>
+            <a href="#about" class="font-body text-body-md text-blush hover:text-on-primary">About Us</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-tertiary">Cake Categories</h3>
+            <a href="#custom-builder" onclick="selectOccasionAndScroll('Birthday')" class="font-body text-body-md text-blush hover:text-on-primary">Birthday Cakes</a>
+            <a href="#custom-builder" onclick="selectOccasionAndScroll('Wedding')" class="font-body text-body-md text-blush hover:text-on-primary">Wedding Cakes</a>
+            <a href="#custom-builder" onclick="selectOccasionAndScroll('Anniversary')" class="font-body text-body-md text-blush hover:text-on-primary">Anniversary Cakes</a>
+            <a href="#custom-builder" onclick="selectOccasionAndScroll('Baby shower')" class="font-body text-body-md text-blush hover:text-on-primary">Baby Shower Cakes</a>
+            <a href="#custom-builder" onclick="selectOccasionAndScroll('Corporate event')" class="font-body text-body-md text-blush hover:text-on-primary">Corporate Event Cakes</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-tertiary">Connect</h3>
+            <a href="https://wa.me/254711934244" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-blush hover:text-on-primary tabular-nums">WhatsApp: +254 711 934 244</a>
+            <a href="https://web.facebook.com/artsycakeskenya" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-blush hover:text-on-primary">Facebook: Artsy Cakes Kenya</a>
+            <a href="https://www.instagram.com/artsycakeskenya" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-blush hover:text-on-primary">Instagram: @artsycakeskenya</a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-secondary flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-center sm:text-left">
+          <p class="font-script text-script-lg-mobile text-tertiary">Let&#39;s Bake Memories Together!</p>
+          <p class="font-label text-label-sm text-blush">© 2026 Artsy Cakes Kenya. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="gallery-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title" class="fixed inset-0 z-50 bg-on-surface/75 backdrop-blur-xs flex items-center justify-center p-gutter-lg">
+      <div class="animate-modal-in bg-surface-container-lowest rounded-xl max-w-2xl w-full overflow-hidden border border-outline-variant shadow-lg flex flex-col">
+        <div class="flex items-center justify-between p-gutter-md border-b border-outline-variant">
+          <div>
+            <h3 id="lightbox-title" class="font-title text-title-lg text-primary">Cake Design</h3>
+            <span id="lightbox-category" class="font-label text-label-sm text-secondary">Category</span>
+          </div>
+          <button type="button" onclick="closeLightbox()" aria-label="Close image viewer" class="w-10 h-10 rounded-full bg-blush text-primary flex items-center justify-center hover:bg-tertiary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="bg-blush max-h-96 overflow-hidden flex items-center justify-center">
+          <img
+            id="lightbox-img"
+            src=""
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/F8E9E6/632D26?text=Artsy+Cakes+Kenya';"
+            alt=""
+            class="w-full h-96 object-cover"
+          >
+        </div>
+        <div class="p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-md text-on-surface-variant">Love this look? We can customise colours, flavours, and sizing for you.</p>
+          <a id="lightbox-wa-btn" href="https://wa.me/254711934244" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>I Want This Design</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/254711934244?text=Hello%20Artsy%20Cakes%20Kenya!%20I%20would%20like%20to%20enquire%20about%20ordering%20a%20cake." target="_blank" rel="noopener noreferrer" aria-label="Chat with Artsy Cakes Kenya on WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary shadow-md border border-tertiary hover:bg-secondary transition-colors duration-state-change">
+      <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19.01L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.49 7 9.71C7 10.93 7.89 12.11 8.01 12.27C8.14 12.44 9.75 14.94 12.25 16.01C14.32 16.9 14.74 16.72 15.19 16.68C15.65 16.64 16.66 16.08 16.87 15.5C17.07 14.92 17.07 14.43 17.01 14.32C16.95 14.22 16.78 14.16 16.53 14.03C16.28 13.91 15.06 13.31 14.83 13.22C14.6 13.14 14.44 13.1 14.27 13.35C14.11 13.6 13.63 14.16 13.48 14.32C13.34 14.49 13.19 14.51 12.95 14.39C12.7 14.26 11.9 14 10.95 13.16C10.21 12.5 9.71 11.68 9.57 11.43C9.42 11.18 9.55 11.05 9.68 10.92C9.79 10.81 9.93 10.63 10.05 10.49C10.18 10.34 10.22 10.24 10.3 10.08C10.38 9.91 10.34 9.77 10.28 9.64C10.22 9.52 9.72 8.29 9.51 7.8C9.31 7.33 9.1 7.34 8.95 7.33H8.53Z"></path>
+      </svg>
+      <span class="font-label text-label-lg hidden sm:inline">WhatsApp Order</span>
+    </a>
+
+  </div>
+
+  <!-- Consolidated Application Logic -->
+  <script>
+    // 1. Mobile Navigation Drawer Toggle
+    const menuBtn = document.getElementById('mobile-menu-toggle');
+    const menuIcon = document.getElementById('mobile-menu-icon');
+    const mobileDrawer = document.getElementById('mobile-nav-drawer');
+
+    if (menuBtn && mobileDrawer) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileDrawer.hasAttribute('hidden');
+        if (isOpen) {
+          mobileDrawer.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          if (menuIcon) menuIcon.textContent = 'menu';
+        } else {
+          mobileDrawer.removeAttribute('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+          if (menuIcon) menuIcon.textContent = 'close';
+        }
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileDrawer.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          if (menuIcon) menuIcon.textContent = 'menu';
+        });
+      });
+    }
+
+    // 2. Minimum Event Date Setup (Prevent past dates)
+    const dateField = document.getElementById('field-date');
+    if (dateField) {
+      const today = new Date().toISOString().split('T')[0];
+      dateField.setAttribute('min', today);
+    }
+
+    // 3. Inspiration Photo Attachment Label Update
+    const photoInput = document.getElementById('field-photo');
+    const photoLabel = document.getElementById('photo-label-text');
+    let uploadedPhotoName = '';
+
+    if (photoInput && photoLabel) {
+      photoInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (file) {
+          uploadedPhotoName = file.name;
+          photoLabel.textContent = 'Selected reference: ' + file.name + ' (please attach this image in WhatsApp too)';
+        }
+      });
+    }
+
+    // 4. Multi-step Custom Cake Builder
+    function goToStep(stepNum) {
+      document.querySelectorAll('.builder-panel').forEach((el) => el.setAttribute('hidden', ''));
+      const target = document.getElementById('builder-step-' + stepNum);
+      if (target) target.removeAttribute('hidden');
+
+      for (let i = 1; i <= 4; i++) {
+        const tab = document.getElementById('step-tab-' + i);
+        if (!tab) continue;
+        if (i === stepNum) {
+          tab.classList.remove('bg-surface-container', 'text-on-surface-variant');
+          tab.classList.add('bg-primary', 'text-on-primary');
+        } else {
+          tab.classList.remove('bg-primary', 'text-on-primary');
+          tab.classList.add('bg-surface-container', 'text-on-surface-variant');
+        }
+      }
+
+      if (stepNum === 4) {
+        updateWhatsAppPreview();
+      }
+    }
+
+    function nextStep(stepNum) {
+      goToStep(stepNum);
+    }
+
+    function selectOccasionAndScroll(occasionValue) {
+      const occ = document.getElementById('field-occasion');
+      if (occ) occ.value = occasionValue;
+      goToStep(1);
+      const builder = document.getElementById('custom-builder');
+      if (builder) builder.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function buildWhatsAppMessage() {
+      const name = (document.getElementById('field-name')?.value || '').trim() || '[Your Name]';
+      const phone = (document.getElementById('field-phone')?.value || '').trim() || '[Your Phone]';
+      const occasion = document.getElementById('field-occasion')?.value || '';
+      const size = document.getElementById('field-size')?.value || '';
+      const flavour = document.getElementById('field-flavour')?.value || '';
+      const filling = (document.getElementById('field-filling')?.value || '').trim() || 'Not specified';
+      const design = document.getElementById('field-design')?.value || '';
+      const colours = (document.getElementById('field-colours')?.value || '').trim() || 'Not specified';
+      const msg = (document.getElementById('field-message')?.value || '').trim() || 'None';
+      const decorations = (document.getElementById('field-decorations')?.value || '').trim() || 'None';
+      const date = document.getElementById('field-date')?.value || 'To be confirmed';
+      const deliveryType = document.getElementById('field-delivery-type')?.value || '';
+      const location = (document.getElementById('field-location')?.value || '').trim() || 'N/A';
+      const budget = (document.getElementById('field-budget')?.value || '').trim() || 'Open to quote';
+      const instructions = (document.getElementById('field-instructions')?.value || '').trim() || 'None';
+      const photoNote = uploadedPhotoName ? ('\nInspiration photo: ' + uploadedPhotoName + ' (will share in chat)') : '';
+
+      return (
+        'Hello Artsy Cakes Kenya!\n' +
+        'I would like to enquire about ordering a custom cake.\n' +
+        'Name: ' + name + ' (' + phone + ')\n' +
+        'Occasion: ' + occasion + '\n' +
+        'Cake size: ' + size + '\n' +
+        'Flavour: ' + flavour + '\n' +
+        'Filling: ' + filling + '\n' +
+        'Design: ' + design + '\n' +
+        'Colours: ' + colours + '\n' +
+        'Cake message: ' + msg + '\n' +
+        'Decorations: ' + decorations + '\n' +
+        'Event date: ' + date + '\n' +
+        'Delivery/collection: ' + deliveryType + '\n' +
+        'Location: ' + location + '\n' +
+        'Budget: ' + budget + '\n' +
+        'Additional instructions: ' + instructions +
+        photoNote + '\n\n' +
+        'Please let me know the availability and quotation.\nThank you!'
+      );
+    }
+
+    function updateWhatsAppPreview() {
+      const preview = document.getElementById('whatsapp-preview');
+      if (preview) preview.textContent = buildWhatsAppMessage();
+    }
+
+    function copyRequestSummary() {
+      const text = buildWhatsAppMessage();
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        const label = document.getElementById('copy-btn-label');
+        if (label) {
+          label.textContent = 'Copied!';
+          setTimeout(() => {
+            label.textContent = 'Copy Details';
+          }, 2000);
+        }
+      } catch (err) {
+        // Fallback ignored cleanly
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    function submitCakeToWhatsApp() {
+      const name = (document.getElementById('field-name')?.value || '').trim();
+      const phone = (document.getElementById('field-phone')?.value || '').trim();
+      const errEl = document.getElementById('builder-error');
+      if (!name || !phone) {
+        if (errEl) errEl.removeAttribute('hidden');
+        return;
+      }
+      if (errEl) errEl.setAttribute('hidden', '');
+      updateWhatsAppPreview();
+      const url = 'https://wa.me/254711934244?text=' + encodeURIComponent(buildWhatsAppMessage());
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    // 5. Gallery Filtering
+    function filterGallery(category, btnEl) {
+      document.querySelectorAll('.gallery-filter-btn').forEach((btn) => {
+        btn.classList.remove('bg-primary', 'text-on-primary');
+        btn.classList.add('bg-blush', 'text-on-blush');
+      });
+      if (btnEl) {
+        btnEl.classList.remove('bg-blush', 'text-on-blush');
+        btnEl.classList.add('bg-primary', 'text-on-primary');
+      }
+      document.querySelectorAll('.gallery-item').forEach((item) => {
+        const itemCat = item.getAttribute('data-category');
+        if (category === 'All Cakes' || itemCat === category) {
+          item.removeAttribute('hidden');
+        } else {
+          item.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    // 6. Gallery Lightbox Viewer (with Backdrop & Escape Key support)
+    const lightboxModal = document.getElementById('gallery-lightbox');
+
+    function openLightbox(src, title, category) {
+      const img = document.getElementById('lightbox-img');
+      const titleEl = document.getElementById('lightbox-title');
+      const catEl = document.getElementById('lightbox-category');
+      const waBtn = document.getElementById('lightbox-wa-btn');
+
+      if (img) {
+        img.src = src;
+        img.alt = title;
+      }
+      if (titleEl) titleEl.textContent = title;
+      if (catEl) catEl.textContent = category;
+      if (waBtn) {
+        const msg = 'Hello Artsy Cakes Kenya! I saw "' + title + '" (' + category + ') in your gallery and I want this design. Please share availability and a quote.';
+        waBtn.href = 'https://wa.me/254711934244?text=' + encodeURIComponent(msg);
+      }
+      if (lightboxModal) {
+        lightboxModal.removeAttribute('hidden');
+      }
+    }
+
+    function closeLightbox() {
+      if (lightboxModal) {
+        lightboxModal.setAttribute('hidden', '');
+      }
+    }
+
+    if (lightboxModal) {
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) {
+          closeLightbox();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightboxModal && !lightboxModal.hasAttribute('hidden')) {
+        closeLightbox();
+      }
+    });
+
+    // 7. Testimonials Carousel
+    const testimonials = [
+      {
+        quote: '"Sample review placeholder: The custom floral cake looked stunning on our dessert table and every single guest asked who baked it."',
+        author: 'Sample Client — Birthday',
+        meta: 'Editable Testimonial Slot 1 of 3'
+      },
+      {
+        quote: '"Sample review placeholder: Thank you for bringing our wedding cake vision to life—it arrived right on time and tasted unforgettable."',
+        author: 'Sample Client — Wedding',
+        meta: 'Editable Testimonial Slot 2 of 3'
+      },
+      {
+        quote: '"Sample review placeholder: Ordering through WhatsApp was effortless and the attention to detail on the cake message was lovely."',
+        author: 'Sample Client — Baby Shower',
+        meta: 'Editable Testimonial Slot 3 of 3'
+      }
+    ];
+    let currentTestimonial = 0;
+
+    function renderTestimonial() {
+      const q = document.getElementById('testimonial-quote');
+      const a = document.getElementById('testimonial-author');
+      const m = document.getElementById('testimonial-occasion');
+      if (q) q.textContent = testimonials[currentTestimonial].quote;
+      if (a) a.textContent = testimonials[currentTestimonial].author;
+      if (m) m.textContent = testimonials[currentTestimonial].meta;
+    }
+
+    function nextTestimonial() {
+      currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+      renderTestimonial();
+    }
+
+    function prevTestimonial() {
+      currentTestimonial = (currentTestimonial - 1 + testimonials.length) % testimonials.length;
+      renderTestimonial();
+    }
+
+    // 8. Quick Enquiry Form
+    function sendQuickEnquiry(e) {
+      e.preventDefault();
+      const name = (document.getElementById('quick-name')?.value || '').trim();
+      const question = (document.getElementById('quick-question')?.value || '').trim();
+      const msg = 'Hello Artsy Cakes Kenya!\nName: ' + name + '\nQuestion: ' + question;
+      window.open('https://wa.me/254711934244?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+    }
+  </script>
+</body>
+</html>
